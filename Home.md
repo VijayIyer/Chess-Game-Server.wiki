@@ -1,0 +1,2 @@
+Main Idea - 
+1. A server which can manage games of chess with moves being sent in the form of move name. The frontend can be built independently, it just needs to send moves in the form of requests to this server endpoint
